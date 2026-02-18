@@ -1,0 +1,12 @@
+/* styles.css */
+h1 {
+    font-size: 18pt;
+    font-weight: bold;
+    margin: 10px 0;
+  }
+  
+  p {
+    font-size: 12pt;
+    line-height: 1.5;
+    margin: 8px 0;
+  }

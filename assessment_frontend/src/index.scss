@@ -1,0 +1,196 @@
+$primaryColor: rgba(2,0,36,1);
+$primaryColorFaded: rgba(2, 0, 36, 0.1);
+$secondaryColor: rgba(9,9,121,0.9);
+$secondaryColorFaded: rgba(9,9,121,0.1);
+
+
+$gradientColor1: $primaryColor;
+$gradientColor2: rgba(60,183,208,1);
+$gradientColor3: $secondaryColor;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+  sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden!important;
+}
+
+// button:hover {
+//   background-color: rgba(9,9,121,0.6) !important;
+// }
+
+code {
+  font-family: Roboto, sans-serif, monospace;
+}
+
+.bg-custom-primary-faded {
+  background: $primaryColorFaded !important;
+}
+
+.bg-custom-secondary-faded {
+  background: $secondaryColorFaded !important;
+}
+
+.custom-icon-btn {
+  color: $secondaryColor !important;
+}
+
+.bg-custom-gradient {
+  //background: $gradientColor1!important;
+  //background: -moz-linear-gradient(50deg, $gradientColor1 0%, $gradientColor2 50%, $gradientColor3 100%)!important;
+  //background: -webkit-linear-gradient(50deg, $gradientColor1 0%, $gradientColor2 50%, $gradientColor3 100%)!important;
+  background: linear-gradient(to left, $primaryColor, $secondaryColor)!important;
+  color: #fff !important;
+}
+
+/*animated gradient bg*/
+.bg-custom-animated{
+  background: linear-gradient(100deg, $gradientColor1, $gradientColor2, $gradientColor3);
+  background-size: 1600% 1600%;
+
+  -webkit-animation: AnimationName 27s ease infinite;
+  -moz-animation: AnimationName 27s ease infinite;
+  -o-animation: AnimationName 27s ease infinite;
+  animation: AnimationName 27s ease infinite;
+}
+
+@-webkit-keyframes AnimationName {
+  0%{background-position:0% 11%}
+  50%{background-position:100% 90%}
+  100%{background-position:0% 11%}
+}
+@-moz-keyframes AnimationName {
+  0%{background-position:0% 11%}
+  50%{background-position:100% 90%}
+  100%{background-position:0% 11%}
+}
+@-o-keyframes AnimationName {
+  0%{background-position:0% 11%}
+  50%{background-position:100% 90%}
+  100%{background-position:0% 11%}
+}
+@keyframes AnimationName {
+  0%{background-position:0% 11%}
+  50%{background-position:100% 90%}
+  100%{background-position:0% 11%}
+}
+
+.bg-white {
+  background: #ffffff;
+}
+
+.bg-custom-primary {
+  background: $primaryColor!important;
+}
+
+.bg-custom-secondary {
+  background: $secondaryColor !important;
+  color: #fff !important;
+}
+
+.text-white {
+  color: #fff;
+}
+
+.text-custom-primary {
+  color: $primaryColor!important;
+}
+
+.text-custom-secondary {
+  color: $secondaryColor !important;
+  border-color: $secondaryColor !important;
+}
+
+.text-custom-success {
+  color: 'rgb(128,0,0,1)' !important;
+}
+
+.main-bg-backdrop {
+  background-color: 'rgba(222, 223, 223, 0.3)' !important
+}
+
+.delete-btn:hover {
+  color: #d60b0b;
+}
+
+.edit-btn:hover {
+  color: $primaryColor;
+}
+
+.custom-btn-primary {
+  color: $secondaryColor !important;
+  // background-color: $secondaryColorFaded;
+}
+
+.custom-btn-secondary {
+  color: $primaryColor !important;
+  // background-color: $secondaryColorFaded;
+}
+
+.custom-btn-white {
+  color: 'white' !important;
+}
+
+.full-width{
+  width: 100% !important;
+}
+
+.h-90 {
+  min-height: 90vh;
+}
+.h-100 {
+  min-height: 100vh;
+}
+
+/* overwrite mui styles */
+.MuiLoadingButton-loadingIndicator{
+  color: white!important;
+}
+
+.MuiTablePagination-selectLabel {
+  margin: 0px!important;
+}
+
+.MuiTablePagination-displayedRows {
+  margin: 0px!important;
+}
+
+/* Hide Input Scrolling with mouse, Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background-color: $primaryColor;
+}
+::-webkit-scrollbar-thumb:window-inactive {
+  width: 6px;
+  background-color: #F5F5F5;
+}
+
+// overwrite css for scrollbars globally
+::-webkit-scrollbar {
+  width: 6px;
+  height: 4px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3);
+  background-color: #F5F5F5;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background-color: $primaryColor;
+}
+::-webkit-scrollbar-thumb:window-inactive {
+  width: 6px;
+  background-color: #F5F5F5;
+}
